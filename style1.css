@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background: #05070f;
+}
+
+img {
+  display: block;
+  margin: 10px auto;
+  max-width: 95%;
+  max-height: 95vh;
+}
